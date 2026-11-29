@@ -81,17 +81,17 @@ h1{
 
 .logo-container {
   background-color:rgba(0, 0, 0, 0.5);
-  height: 19vh;
+  height: 15vh;
   margin-top: 25vh;
   display:flex; 
   flex-direction: row;
-  padding: 20px;
+  padding: 16px;
   justify-content: center;
   align-items: center;
 }
 
 img {
-  width:160px;
+  width:120px;
   height: 100%;
   object-fit: cover;
 }
