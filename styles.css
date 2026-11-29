@@ -61,17 +61,20 @@ h1{
 }
 .ancestor-container{
     display: flex;
+    width: 100%;
     flex-direction: row;
 }
 
 .image-side{
-    width: 37%;
+    width: 30%;
     min-height:100vh;
 }
 
 .web-container{
-    width:60% ;
+   width: 70%;
     min-height: 100vh;
+    display:flex;
+    flex-direction: column;
 }
 
 .ancestor-container .image-side{
@@ -94,4 +97,18 @@ img {
   width:120px;
   height: 100%;
   object-fit: cover;
+}
+
+.head-container{
+  height: 35%;
+  width: 100%;
+}
+.form-container{
+  height:30%;
+  width: 100%;
+}
+.footer{
+  height:35%;
+  width:100%;
+  background-color: ;
 }
